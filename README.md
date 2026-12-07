@@ -33,6 +33,13 @@ OpenAPI / Swagger UI:
 └── docker-compose.yml
 ```
 
+## Tech stack
+
+- **Backend (`api/`)**: Java 21, Spring Boot 3.4, Maven, MyBatis-Plus 3.5, Sa-Token 1.40 (Redis session/token store), SpringDoc OpenAPI 2.8, Spring Mail, Apache POI 5.3 (Excel export), BCrypt
+- **Storefront (`web/`)**: Next.js 14 (Pages Router), React 18, TypeScript 5, MUI 5, Tailwind CSS 3 + DaisyUI, MobX 6, SWR, Axios, Swiper
+- **Admin (`admin/`)**: Umi 4 (`@umijs/max`), React 18, TypeScript 5, Ant Design 5, ProComponents 2, React Quill, Axios
+- **Infra**: MySQL 8.0, Redis 7, Nginx, Docker / Docker Compose
+
 ## Quick start (Docker Compose)
 
 The easiest way to run everything locally is with Docker Compose. It brings up MySQL 8, Redis 7, the Java API, Next.js frontend, admin SPA, and an Nginx gateway on port `8080`.
@@ -121,9 +128,3 @@ Most settings have working local defaults in `docker-compose.yml`. Optional inte
 | `RUN_SEED` | `true` | Seed sample data when tables are empty |
 | `SMTP_HOST` / `SMTP_USER` / `SMTP_PASSWORD` / `SMTP_FROM` | *(empty)* | Email verification codes. If omitted, codes are stored in DB and logged to stdout instead of sending mail |
 | `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` | *(empty)* | Google OAuth2 sign-in |
-
-## Notes
-
-- Uploaded images (deal thumbnails, brand/store logos, banners, user avatars) are stored on local disk under `api/uploads` (persisted via the `api_uploads` volume in Docker) and served through `/api/medias/images/{id}.{ext}`.
-- Auth tokens are managed by Sa-Token backed by Redis and sent as `Authorization: Bearer <token>`.
-- Order export (`/api/manage/shop/orders/export`) generates an `.xlsx` file with optional `start` / `end` date filters.
