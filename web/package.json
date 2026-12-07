@@ -1,0 +1,48 @@
+{
+  "name": "nextjs-taoke",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 5555",
+    "build": "next build",
+    "start": "next start -p 8888",
+    "lint": "next lint",
+    "deploy": "pm2 deploy production"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^4.8.1",
+    "@emotion/react": "^11.13.5",
+    "@emotion/styled": "^11.13.5",
+    "@mui/icons-material": "^5.16.7",
+    "@mui/material": "^5.16.7",
+    "@mui/system": "^5.16.7",
+    "axios": "^1.7.9",
+    "classnames": "^2.5.1",
+    "copy-to-clipboard": "^3.3.3",
+    "daisyui": "^2.51.6",
+    "lodash": "^4.17.21",
+    "mobx": "^6.13.5",
+    "mobx-react": "^7.6.0",
+    "next": "^14.2.25",
+    "pm2": "^5.4.3",
+    "prop-types": "^15.8.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "swiper": "^8.4.7",
+    "swr": "^2.2.5",
+    "tailwind-scrollbar-hide": "^1.1.7"
+  },
+  "devDependencies": {
+    "@svgr/webpack": "^8.1.0",
+    "@types/node": "^20.17.6",
+    "@types/prop-types": "^15.7.13",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^14.2.25",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.6.3"
+  }
+}

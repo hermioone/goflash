@@ -1,0 +1,96 @@
+@import (reference) '@/theme-vars.less';
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+.colorWeak {
+  filter: invert(80%);
+}
+
+.ant-layout {
+  min-height: 100vh;
+}
+.ant-pro-sider.ant-layout-sider.ant-pro-sider-fixed {
+  left: unset;
+}
+
+canvas {
+  display: block;
+}
+
+body {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+@media (max-width: @screen-xs) {
+  .ant-table {
+    width: 100%;
+    overflow-x: auto;
+    &-thead > tr,
+    &-tbody > tr {
+      > th,
+      > td {
+        white-space: pre;
+        > span {
+          display: block;
+        }
+      }
+    }
+  }
+}
+
+// Compatible with IE11
+@media screen and(-ms-high-contrast: active), (-ms-high-contrast: none) {
+  body .ant-design-pro > .ant-layout {
+    min-height: 100vh;
+  }
+}
+
+.ant-btn-primary {
+  background-color: #1890ff !important;
+  border-color: #1890ff !important;
+}
+a {
+  color: #1890ff !important;
+}
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.ReactQuill {
+  width: 100%;
+  height: 260px;
+}
+.ReactQuillForm {
+  height: 340px;
+}
+.imgUrl {
+  // height: 200px;
+}
+.imageUrl {
+  margin-top: 2px;
+  margin-bottom: 2px;
+}
+
+.bg-white {
+  .button {
+    margin-left: 20px;
+  }
+}
+
+// .create-form-list {
+.ant-form-vertical .ant-form-item-row {
+  flex-direction: row !important;
+}
+// }

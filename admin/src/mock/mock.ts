@@ -1,0 +1,78 @@
+export const DealsList = {
+  result: {
+    data: [
+      {
+        name: 'deal example 1',
+        sellPrice: 32,
+        discountPrice: 12,
+        imageUrl:
+          'http://goflashdeal.pincman.com/_next/image?url=https%3A%2F%2Fsource.unsplash.com%2Frandom%2F%3Fshoes&w=256&q=75',
+        describe: '',
+        allianceId: 1,
+        allianceName: 'Alliance 1',
+        categoryName: 'Shoes',
+        categoryId: 1,
+        status: 1,
+        brand: 'Nike',
+        updatedAt: 12121212,
+      },
+      {
+        name: 'deal example 2',
+        sellPrice: 32,
+        brand: 'Nike',
+        discountPrice: 12,
+        imageUrl:
+          'http://goflashdeal.pincman.com/_next/image?url=https%3A%2F%2Fsource.unsplash.com%2Frandom%2F%3Fshoes&w=256&q=75',
+        describe: '',
+        allianceId: 1,
+        allianceName: 'Alliance 2',
+        categoryName: 'Shoes',
+        status: 1,
+        updatedAt: 12121212,
+      },
+      {
+        name: 'deal example 3',
+        sellPrice: 32,
+        brand: 'Nike',
+        discountPrice: 12,
+        imageUrl:
+          'http://goflashdeal.pincman.com/_next/image?url=https%3A%2F%2Fsource.unsplash.com%2Frandom%2F%3Fshoes&w=256&q=75',
+        describe: '',
+        allianceId: 1,
+        allianceName: 'Alliance 2',
+        categoryName: 'Shoes',
+        status: 1,
+        updatedAt: 12121212,
+      },
+      {
+        name: 'deal example 4',
+        sellPrice: 32,
+        brand: 'Nike',
+        discountPrice: 12,
+        imageUrl:
+          'http://goflashdeal.pincman.com/_next/image?url=https%3A%2F%2Fsource.unsplash.com%2Frandom%2F%3Fshoes&w=256&q=75',
+        describe: '',
+        allianceId: 1,
+        allianceName: 'Alliance 2',
+        categoryName: 'Shoes',
+        status: 1,
+        updatedAt: 12121212,
+      },
+      {
+        name: 'deal example 5',
+        sellPrice: 32,
+        brand: 'Nike',
+        discountPrice: 12,
+        imageUrl:
+          'http://goflashdeal.pincman.com/_next/image?url=https%3A%2F%2Fsource.unsplash.com%2Frandom%2F%3Fshoes&w=256&q=75',
+        describe: '',
+        allianceId: 1,
+        allianceName: 'Alliance 2',
+        categoryName: 'Shoes',
+        status: 1,
+        updatedAt: 12121212,
+      },
+    ],
+    total: 2,
+  },
+};
